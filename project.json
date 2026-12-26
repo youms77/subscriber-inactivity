@@ -1,0 +1,42 @@
+{
+  "id": "subscriber-inactivity",
+  "type": "academic",
+  "title": {
+    "fr": "Inactivité des abonnés d'un opérateur télécom",
+    "en": "Inactivity of a telecom operator's subscribers"
+  },
+  "summary": {
+    "fr": "En contactant les 20 % d'abonnés les plus à risque, l'opérateur atteindrait 60 % de ceux qui sont inactifs depuis plus de sept jours.",
+    "en": "By contacting the 20% of subscribers most at risk, the operator would reach 60% of those inactive for more than seven days."
+  },
+  "description": {
+    "fr": [
+      "Cette étude prédit la durée d'inactivité de 49 915 abonnés d'un opérateur de télécommunications à partir de leur comportement récent. Elle combine une segmentation des abonnés, une régression sur le nombre de jours d'inactivité et une classification en cinq niveaux.",
+      "La segmentation distingue six profils : 57 % des clients récents à usage léger sont inactifs depuis plus de sept jours, contre 6 % des utilisateurs réguliers de data et de voix. Les méthodes d'ensemble réduisent l'erreur de prévision (RMSE) de 14,7 à 12,1 jours et portent le F1 macro de la classification de 0,33 à 0,48. Sur les 9 983 abonnés de l'échantillon de test, le modèle retrouve 87 % des inactifs de trente jours et plus. La part de 60 % atteinte en contactant 20 % des abonnés tombe à 46 % lorsque les modèles s'appuient seulement sur le comportement passé."
+    ],
+    "en": [
+      "This study predicts the inactivity of 49,915 subscribers of a telecommunications operator from their recent behaviour. It combines a segmentation of the subscribers, a regression of the number of days of inactivity and a classification into five levels.",
+      "The segmentation distinguishes six profiles: 57% of the recent customers with light use have been inactive for more than seven days, against 6% of the regular users of data and voice. Ensemble methods reduce the prediction error (RMSE) from 14.7 to 12.1 days and raise the macro F1 score of the classification from 0.33 to 0.48. On the 9,983 subscribers of the test sample, the model finds 87% of those inactive for thirty days or more. The 60% share reached by contacting 20% of the subscribers falls to 46% when the models rely only on past behaviour."
+    ]
+  },
+  "methods": ["Segmentation", "Random forest", "Stacking", "CatBoost"],
+  "tools": ["Python", "LaTeX"],
+  "date": "2026",
+  "authors": ["YOUMBI BILLONG Joël"],
+  "role": {
+    "fr": "Version remaniée par l'auteur d'un travail académique collectif.",
+    "en": "Revised by the author from a collective academic project."
+  },
+  "languages": {
+    "report": ["fr", "en"],
+    "app": []
+  },
+  "links": {
+    "repo": "https://github.com/youms77/subscriber-inactivity",
+    "demo": null,
+    "report_fr": "https://github.com/youms77/subscriber-inactivity/blob/main/Rapport_final_FR.pdf",
+    "report_en": "https://github.com/youms77/subscriber-inactivity/blob/main/Final_report_EN.pdf"
+  },
+  "cover": null,
+  "status": "finished"
+}
